@@ -19,4 +19,4 @@ I'm currently looking for Summer 2027 software engineering internships.
 - **[The Last Paladin](https://lucaswehr.itch.io/the-last-paladin):** A multiplayer game I built on my own over a year and a half, with 10,000+ lines of C++ and a Docker server hosted on Azure. It has 100+ downloads on itch.io.
 
 ## Links
-[Resume](./Lucas_Wehr_Resume.pdf) | [Portfolio](https://lucaswehr.github.io/Portfolio-Wehr/) | [LinkedIn](https://www.linkedin.com/in/lucas-wehr/) 
+[Portfolio](https://lucaswehr.github.io/Portfolio-Wehr/) | [LinkedIn](https://www.linkedin.com/in/lucas-wehr/) 
