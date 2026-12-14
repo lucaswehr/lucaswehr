@@ -1,4 +1,4 @@
-# Lucas Wehr
+
 lucas.wehr@wsu.edu
 
 # Lucas Wehr
