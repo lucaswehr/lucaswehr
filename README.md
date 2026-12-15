@@ -1,7 +1,6 @@
-
-lucas.wehr@wsu.edu
-
 # Lucas Wehr
+
+lucas.wehr26@gmail.com
 
 I'm a Computer Science student at Washington State University (3.9 GPA, graduating May 2028) and a software engineer intern at Schweitzer Engineering Laboratories (SEL). At SEL I build and maintain full-stack web apps that 3,000+ employees use across 6 sites, working on everything from the SQL stored procedures to the C#/.NET APIs to the React frontends.
 
